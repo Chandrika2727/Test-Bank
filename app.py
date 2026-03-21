@@ -317,7 +317,7 @@ def get_recipient(username):
 @login_required
 def transactions():
     txns = Transaction.query.filter_by(user_id=current_user.id).order_by(Transaction.date.desc()).all()
-    return render_template("transactions.html", user=current_user, transactions=txn)
+    return render_template("transactions.html", user=current_user, transactions=txns)
 
 
 # --------------------
